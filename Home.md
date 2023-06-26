@@ -22,11 +22,16 @@ catkin_make
 
 ## Usage
 
-To use the Mask RCNN model within a ROS environment, simply launch the mask rcnn service and this depth detector
+To use the Mask RCNN model within a ROS environment, simply launch the demo launch file.
 
+``
+roslaunch Instance_Segmentation_Depth demo.launch
 ```
-rosrun mask_rcnn_ros infer_service.py
-rosrun Instance_Segmentation_Depth depth_of_objects.py
+
+If you would like to also visualise detections in 3d space using Rviz, use:
+
+``
+rosrun Instance_Segmentation_Depth visualisation_node.py
 ```
 
 ## Contributing
